@@ -1,0 +1,103 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: 'Cairo', 'Tajawal', sans-serif;
+    background-color: #F5EFE6;
+    color: #3D3532;
+    overflow-x: clip;
+  }
+
+  body {
+    background-color: #F5EFE6;
+    color: #3D3532;
+    overflow-x: clip;
+  }
+
+  html[dir='ltr'] body {
+    font-family: 'Cairo', 'Tajawal', system-ui, sans-serif;
+  }
+}
+
+@layer utilities {
+  .text-gold-gradient {
+    background: linear-gradient(120deg, #B88E44 0%, #E5C98B 45%, #C5A059 70%, #9E7834 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  .bg-gold-gradient {
+    background: linear-gradient(120deg, #B88E44 0%, #E5C98B 50%, #9E7834 100%);
+  }
+
+  .bg-gold-shimmer {
+    background: linear-gradient(
+      110deg,
+      #B88E44 0%,
+      #E5C98B 25%,
+      #C5A059 50%,
+      #E5C98B 75%,
+      #9E7834 100%
+    );
+    background-size: 200% auto;
+  }
+
+  .bg-burgundy-gradient {
+    background: linear-gradient(135deg, #4A0E1C 0%, #5E1224 50%, #350914 100%);
+  }
+
+  .glass-beige {
+    background: rgba(245, 239, 230, 0.85);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+  }
+
+  .border-gold-subtle {
+    border-color: rgba(197, 160, 89, 0.35);
+  }
+
+  .gold-hairline {
+    background: linear-gradient(90deg, transparent, #C5A059, #E5C98B, #C5A059, transparent);
+  }
+
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
+
+/* Subtle luxury scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #EDE3D2;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #C5A059, #9E7834);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #5E1224;
+}
+
+/* Pause marquee on hover */
+.marquee-container:hover .marquee-track {
+  animation-play-state: paused;
+}
+
+/* Custom grain/velvet texture helper */
+.luxury-dots {
+  background-image: radial-gradient(rgba(197, 160, 89, 0.16) 1px, transparent 1px);
+  background-size: 26px 26px;
+}
